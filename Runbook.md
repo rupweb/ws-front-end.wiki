@@ -15,3 +15,10 @@ npm start
 
 The test login is test/test1234
 The login uses the aws-exports.js file and the .env.development to authenticate with AWS cognito.
+
+## Aeron tests
+
+You can test aeron encoding and decoding by using
+
+G:\WS\ws-front-end\frontend> node tests/aeron/encodeQuoteRequestTest.mjs
+G:\WS\ws-front-end\frontend> node tests/aeron/encodeDealRequestTest.mjs
