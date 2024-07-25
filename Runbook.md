@@ -13,7 +13,8 @@ ws-front-end sends and receives aeron generated binary messages over the websock
 
 ## Login
 
-The test login is test/test1234
+The test login is `test/test1234`
+
 The login uses the aws-exports.js file and the .env.development to authenticate with AWS cognito.
 
 ## Aeron tests
