@@ -3,13 +3,13 @@
 ws-front-end sends and receives aeron generated binary messages over the websocket using JS encoders and decoders derived from the Java encoders and decoders.
 
 ### Install dependencies
-npm install
+`npm install`
 
 ### Build the React project
-npm run build
+`npm run build`
 
 ### Start the project
-npm start
+`npm start`
 
 ## Login
 
