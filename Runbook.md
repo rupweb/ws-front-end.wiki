@@ -20,5 +20,5 @@ The login uses the aws-exports.js file and the .env.development to authenticate 
 
 You can test aeron encoding and decoding by using
 
-G:\WS\ws-front-end\frontend> node tests/aeron/encodeQuoteRequestTest.mjs
-G:\WS\ws-front-end\frontend> node tests/aeron/encodeDealRequestTest.mjs
+`G:\WS\ws-front-end\frontend> node tests/aeron/encodeQuoteRequestTest.mjs`
+`G:\WS\ws-front-end\frontend> node tests/aeron/encodeDealRequestTest.mjs`
